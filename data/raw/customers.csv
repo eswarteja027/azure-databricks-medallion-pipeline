@@ -1,0 +1,5 @@
+customer_id,customer_name,email,city,state,signup_date
+1,John Smith,john@example.com,Dallas,TX,2024-01-10
+2,Sarah Lee,sarah@example.com,Austin,TX,2024-02-15
+3,David Brown,david@example.com,Phoenix,AZ,2024-03-20
+4,Emily Clark,emily@example.com,Seattle,WA,2024-04-01
