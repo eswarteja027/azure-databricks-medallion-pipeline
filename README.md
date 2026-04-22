@@ -51,4 +51,13 @@ azure-databricks-medallion-pipeline/
 ├── tests/
 ├── requirements.txt
 └── README.md
+## Data Quality Validation
+The project includes basic data quality checks on the Silver layer data.
+
+### Validations performed
+- null check on `order_id`
+- negative value check on `quantity`
+
+Validation logic is available in:
+- `tests/test_data_quality.py`
 
