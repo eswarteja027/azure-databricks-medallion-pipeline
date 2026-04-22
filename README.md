@@ -61,3 +61,8 @@ The project includes basic data quality checks on the Silver layer data.
 Validation logic is available in:
 - `tests/test_data_quality.py`
 
+## Sample Output
+The following screenshot shows the Gold layer customer order summary generated in Databricks.
+
+![Gold Output](docs/gold_output.png)
+
